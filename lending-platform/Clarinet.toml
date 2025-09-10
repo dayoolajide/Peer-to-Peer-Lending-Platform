@@ -1,0 +1,11 @@
+[project]
+name = "lending-platform"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.P2P-lending]
+path = "contracts/P2P-lending.clar"
+depends_on = []
